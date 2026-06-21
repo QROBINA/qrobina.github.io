@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241a16"/>
+      <stop offset="1" stop-color="#0e0c0a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.25" r="0.7">
+      <stop offset="0" stop-color="#c98a4b" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#c98a4b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.2" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#7b2d26" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#7b2d26" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <rect width="1200" height="800" fill="url(#glow2)"/>
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="400" x2="1200" y2="400"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="300" y1="0" x2="300" y2="800"/>
+    <line x1="600" y1="0" x2="600" y2="800"/>
+    <line x1="900" y1="0" x2="900" y2="800"/>
+  </g>
+  <text x="1140" y="240" text-anchor="end" font-family="Playfair Display, Georgia, serif" font-size="340" font-weight="700" fill="#ffffff" fill-opacity="0.07">01</text>
+  <text x="64" y="640" font-family="Playfair Display, Georgia, serif" font-size="72" font-weight="600" fill="#ffffff">Lumière Studio</text>
+  <text x="66" y="694" font-family="JetBrains Mono, monospace" font-size="22" letter-spacing="3" fill="#c98a4b">BRAND &AMP; MARKETING SITE</text>
+  <circle cx="80" cy="540" r="6" fill="#c98a4b"/>
+</svg>
