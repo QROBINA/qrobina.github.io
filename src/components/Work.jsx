@@ -62,7 +62,7 @@ export default function Work() {
                 <div className="flex min-w-0 items-baseline gap-4">
                   {/* Inline thumbnail below md (desktop uses the cursor preview instead) */}
                   <img
-                    src={p.image}
+                    src={import.meta.env.BASE_URL + p.image.slice(1)}
                     alt=""
                     aria-hidden="true"
                     loading="lazy"
@@ -111,7 +111,7 @@ export default function Work() {
             {projects.map((p, i) => (
               <motion.img
                 key={p.id}
-                src={p.image}
+                src={import.meta.env.BASE_URL + p.image.slice(1)}
                 alt=""
                 animate={{ opacity: active === i ? 1 : 0 }}
                 transition={{ duration: 0.3 }}
