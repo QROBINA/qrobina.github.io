@@ -43,7 +43,7 @@ export default function Hero() {
             {/* Line A — image clipped INTO the letters (the Septiembre move) */}
             <span
               className="text-clip-img block pb-[0.08em] text-[clamp(3.25rem,15vw,13rem)] font-bold leading-[0.95]"
-              style={{ backgroundImage: `url('${import.meta.env.BASE_URL}projects/hero-fill.svg')` }}
+              style={{ backgroundImage: "url('/projects/hero-fill.svg')" }}
             >
               {t.hero.lineA}
               <span className="text-wine" style={{ WebkitTextFillColor: '#7b2d26' }}>
